@@ -1,0 +1,39 @@
+{
+  "name": "copilot-hook",
+  "displayName": "Copilot Hook",
+  "description": "Local HTTP server that receives staged commit context and opens Copilot Chat inside VS Code.",
+  "version": "0.1.0",
+  "publisher": "your-name",
+  "engines": {
+    "vscode": "^1.76.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {},
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "build": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "compile": "tsc -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.92.0",
+    "@vscode/test-electron": "^2.3.8",
+    "fs-extra": "^11.1.1",
+    "typescript": "^5.6.3",
+    "@types/node": "^18.0.0",
+    "@types/mocha": "^10.0.10",
+    "@typescript-eslint/eslint-plugin": "^8.42.0",
+    "@typescript-eslint/parser": "^8.42.0",
+    "eslint": "^9.34.0",
+    "@vscode/test-cli": "^0.0.11"
+  }
+}
